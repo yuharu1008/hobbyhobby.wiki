@@ -1,9 +1,12 @@
 ### Welcome to the hobbyhobby wiki!
-- 準備
+- 環境準備
 - GitHub
 - リモートリポジトリ
 - ローカルリポジトリ
 - Jasmine
--->DONE
+
+- やりたいこと
+- オセロゲーム実装
+- Unitテスト
+- UIテスト 
 - CIツールとの連携
--->UNDONE
